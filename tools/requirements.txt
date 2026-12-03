@@ -1,1 +1,1 @@
-CoolProp>=8.0.0
+CoolProp>=8.1.0
